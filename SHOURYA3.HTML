@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Answer Copy Checker Project</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #eef2f3, #dfe9f3);
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+    h2 {
+      color: #4a4a8a;
+      border-left: 5px solid #764ba2;
+      padding-left: 10px;
+      margin-bottom: 15px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      transition: transform 0.6s ease, opacity 0.6s ease;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .highlight {
+      background: #fff7cc;
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    img.project-img {
+      display: block;
+      margin: 20px auto;
+      max-width: 60%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AI Answer Copy Checker</h1>
+    <p>Helping students evaluate and improve their answers with AI</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Problem Scoping</h2>
+      <p>Many students practicing <span class="highlight">previous year questions (PYQs)</span> do not have someone to check their answers. Without feedback, they remain unsure of their preparation. This project bridges that gap using AI assistance.</p>
+    </div>
+
+    <div class="card">
+      <h2>4W Canvas</h2>
+      <!-- First Row -->
+      <div class="grid">
+        <div class="card">
+          <h3>Who</h3>
+          <p>This project is for <span class="highlight">students</span> who are preparing for exams on their own and need feedback on written answers.</p>
+        </div>
+        <div class="card">
+          <h3>What</h3>
+          <p>An AI-powered tool that <span class="highlight">checks answers</span> against key points and gives marks with suggestions for improvement.</p>
+        </div>
+      </div>
+      <!-- Second Row -->
+      <div class="grid" style="margin-top:20px;">
+        <div class="card">
+          <h3>When</h3>
+          <p>It is used during <span class="highlight">practice sessions</span> and self-study, especially when students revise PYQs or sample papers.</p>
+        </div>
+        <div class="card">
+          <h3>Why</h3>
+          <p>To provide <span class="highlight">quick, lenient feedback</span> without needing a teacher, helping students track progress and boost confidence.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Problem Statement Template</h2>
+      <p>Students lack an effective way to <span class="highlight">evaluate written answers</span> while practicing alone. Our project provides an AI app where they upload the question and answer copy, and the AI gives marks and suggestions in a <span class="highlight">lenient and supportive</span> manner. This improves self-learning.</p>
+    </div>
+
+    <div class="card">
+      <h2>Project Illustration</h2>
+      <img src="ai.png" alt="AI Student Illustration" class="project-img">
+      <p style="text-align:center;">AI helps students check and improve their answers.</p>
+    </div>
+
+    <div class="card">
+      <h2>How It Works</h2>
+      <img src="girl.png" alt="AI Flow Infographic" class="project-img">
+      <p style="text-align:center;">Flowchart showing the process: Upload Question ? Upload Answer ? AI Check ? Marks & Feedback.</p>
+    </div>
+
+    <div class="card">
+      <h2>Summary</h2>
+      <p>This project aims to help students <span class="highlight">self-evaluate</span> their written answers using AI. With clear feedback, suggestions, and a lenient marking approach, students can prepare better for exams without needing constant supervision.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Created by SHOURYA DANSENA | Student Project 2025</p>
+  </footer>
+
+  <script>
+    // Animation for cards
+    const cards = document.querySelectorAll('.card');
+    const revealCards = () => {
+      cards.forEach(card => {
+        const rect = card.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 50) {
+          card.classList.add('show');
+        }
+      });
+    };
+    window.addEventListener('scroll', revealCards);
+    window.addEventListener('load', revealCards);
+  </script>
+</body>
+</html>
